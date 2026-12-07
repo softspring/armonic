@@ -14,7 +14,7 @@
     "require-dev": {
         "ergebnis/composer-normalize": "^2.50",
         "friendsofphp/php-cs-fixer": "^3.94",
-        "phpstan/phpstan": "^2.1 <2.4",
+        "phpstan/phpstan": "^2.1 <2.4 || ^2.0",
         "rector/rector": "^2.6.7",
         "symfony/polyfill-php85": "^1.33",
         "symfony/yaml": "^6.4 || ^7.4 || ^8.0"
